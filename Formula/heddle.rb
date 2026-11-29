@@ -5,38 +5,38 @@ require_relative "../lib/private_strategy"
 class Heddle < Formula
   desc "Ticket system for agentic work"
   homepage "https://github.com/thilob97/heddle"
-  version "0.3.0"
+  version "0.4.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/thilob97/heddle/releases/download/v0.3.0/" \
-          "heddle_v0.3.0_darwin_arm64.tar.gz",
+      url "https://github.com/thilob97/heddle/releases/download/v0.4.0/" \
+          "heddle_v0.4.0_darwin_arm64.tar.gz",
           using: GitHubPrivateReleaseAssetDownloadStrategy
-      sha256 "08e0b37bf5f8e39b90a1ece69a273eff08014fcb1c8017f7395fe75f64d01a8b"
+      sha256 "f3fb834397b6cb91c5a478ee734c6e39bc9fb84b34df2a75afae9ec424873b49"
     end
 
     on_intel do
-      url "https://github.com/thilob97/heddle/releases/download/v0.3.0/" \
-          "heddle_v0.3.0_darwin_amd64.tar.gz",
+      url "https://github.com/thilob97/heddle/releases/download/v0.4.0/" \
+          "heddle_v0.4.0_darwin_amd64.tar.gz",
           using: GitHubPrivateReleaseAssetDownloadStrategy
-      sha256 "3a011b93882212b5bef69283de37875abb6086b810469acf202fef3bf22982a4"
+      sha256 "944c5bbebc3995497e7a874cffb98ad21030e747c994c4e7f1ba941c0d3ac2b4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thilob97/heddle/releases/download/v0.3.0/" \
-          "heddle_v0.3.0_linux_arm64.tar.gz",
+      url "https://github.com/thilob97/heddle/releases/download/v0.4.0/" \
+          "heddle_v0.4.0_linux_arm64.tar.gz",
           using: GitHubPrivateReleaseAssetDownloadStrategy
-      sha256 "d4c236ecec670d30d951b84b336c137944245b3697945400caae41be2ee7b5dd"
+      sha256 "abb3ba37187fe7d35d804bb4c9056cb5e453d6cfe2151e8575d70a486f3af8d9"
     end
 
     on_intel do
-      url "https://github.com/thilob97/heddle/releases/download/v0.3.0/" \
-          "heddle_v0.3.0_linux_amd64.tar.gz",
+      url "https://github.com/thilob97/heddle/releases/download/v0.4.0/" \
+          "heddle_v0.4.0_linux_amd64.tar.gz",
           using: GitHubPrivateReleaseAssetDownloadStrategy
-      sha256 "e4bcf6fd098c7c54f7acc2be6e3b3e15020f6037174774ff86f23a3f7a938af7"
+      sha256 "6280c31aea8e678cc270c1affb31c965c6088ace43eb980156981753c34360f9"
     end
   end
 
