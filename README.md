@@ -17,6 +17,7 @@ export HOMEBREW_GITHUB_API_TOKEN=$(gh auth token)
 
 ```sh
 brew tap thilob97/heddle
+brew trust thilob97/heddle     # Homebrew 7: fremden Tap einmal freigeben
 brew install heddle
 ```
 
