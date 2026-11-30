@@ -4,34 +4,34 @@
 class Heddle < Formula
   desc "Ticket system for agentic work"
   homepage "https://github.com/thilob97/heddle"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/thilob97/heddle/releases/download/v0.5.0/" \
-          "heddle_v0.5.0_darwin_arm64.tar.gz"
-      sha256 "6a3e9bb87ec11d1af68c647b1113155d39e94f0725e8da7b2a857f657c9432b5"
+      url "https://github.com/thilob97/heddle/releases/download/v0.5.1/" \
+          "heddle_v0.5.1_darwin_arm64.tar.gz"
+      sha256 "fdcb88388c72f828b82153954b7799b0f3a0da39ad42909b31aeaeda1ac01d92"
     end
 
     on_intel do
-      url "https://github.com/thilob97/heddle/releases/download/v0.5.0/" \
-          "heddle_v0.5.0_darwin_amd64.tar.gz"
-      sha256 "033a5c67059aae13e12d417bf8d6791a0b262b1331b7a6b5aa36c38751fd53f5"
+      url "https://github.com/thilob97/heddle/releases/download/v0.5.1/" \
+          "heddle_v0.5.1_darwin_amd64.tar.gz"
+      sha256 "988cc74a30e024ee7ad6694617d52a9a0a73519f59b3166be5313b6ad662283d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thilob97/heddle/releases/download/v0.5.0/" \
-          "heddle_v0.5.0_linux_arm64.tar.gz"
-      sha256 "fee576d64f8006cb19ca4cd29fec01bb60e71535c27fe3cde5387ea098a15894"
+      url "https://github.com/thilob97/heddle/releases/download/v0.5.1/" \
+          "heddle_v0.5.1_linux_arm64.tar.gz"
+      sha256 "9f4f024b11bde3ebe047181b387f3a4729ebe6274e3f1ecaa34ec42d5fd55409"
     end
 
     on_intel do
-      url "https://github.com/thilob97/heddle/releases/download/v0.5.0/" \
-          "heddle_v0.5.0_linux_amd64.tar.gz"
-      sha256 "6c235c48e6e46b70ab8d6f96888d86829f0e417a4c914e43cce5bfd1a4ebe8d3"
+      url "https://github.com/thilob97/heddle/releases/download/v0.5.1/" \
+          "heddle_v0.5.1_linux_amd64.tar.gz"
+      sha256 "43d81272e8a0c1c419f991440009e1286c6b4f257f99bf5be01f38be3eaca845"
     end
   end
 
