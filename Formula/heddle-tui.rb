@@ -4,36 +4,36 @@
 class HeddleTui < Formula
   desc "Terminal UI for heddle"
   homepage "https://github.com/thilob97/heddle-tui"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   depends_on "heddle"
 
   on_macos do
     on_arm do
-      url "https://github.com/thilob97/heddle-tui/releases/download/v0.1.0/" \
-          "heddle-tui_v0.1.0_darwin_arm64.tar.gz"
-      sha256 "acf8601127fabb76211980db6cee6d85d8e063997f30dddf0cb5a2ab1384bd31"
+      url "https://github.com/thilob97/heddle-tui/releases/download/v0.1.1/" \
+          "heddle-tui_v0.1.1_darwin_arm64.tar.gz"
+      sha256 "e02b6b5f1eca8d8526c394f2e3d847602da394832a959d6c23db63ef1107c951"
     end
 
     on_intel do
-      url "https://github.com/thilob97/heddle-tui/releases/download/v0.1.0/" \
-          "heddle-tui_v0.1.0_darwin_amd64.tar.gz"
-      sha256 "e3fe3989e8b8a8105df8cfdf3ed8b9f25ac1f932d2333ca2068784b3c2c6ddcd"
+      url "https://github.com/thilob97/heddle-tui/releases/download/v0.1.1/" \
+          "heddle-tui_v0.1.1_darwin_amd64.tar.gz"
+      sha256 "8c72517133f92e76dc36226c47f81da76d2792ce163c65f302924b7b667c95a2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thilob97/heddle-tui/releases/download/v0.1.0/" \
-          "heddle-tui_v0.1.0_linux_arm64.tar.gz"
-      sha256 "029b17dd86bae2ec8ddbfb39a98d89764603562602026a890fa51a1c8db69e9b"
+      url "https://github.com/thilob97/heddle-tui/releases/download/v0.1.1/" \
+          "heddle-tui_v0.1.1_linux_arm64.tar.gz"
+      sha256 "1fde2e94b1a50fece8e8b83fad087c517205bc0ab4236f13e9d0e293a178308f"
     end
 
     on_intel do
-      url "https://github.com/thilob97/heddle-tui/releases/download/v0.1.0/" \
-          "heddle-tui_v0.1.0_linux_amd64.tar.gz"
-      sha256 "09e29e9a89bc8a5ee8a709489d547b6ecf695340057ced46c4a1fcedb08d7e5a"
+      url "https://github.com/thilob97/heddle-tui/releases/download/v0.1.1/" \
+          "heddle-tui_v0.1.1_linux_amd64.tar.gz"
+      sha256 "98b2cec0d4c848e8c978c34a1b101707e2294ab870d396de16b3882ab638bb79"
     end
   end
 
